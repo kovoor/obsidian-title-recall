@@ -1,0 +1,9 @@
+{
+    "id": "title-recall",
+    "name": "Title Recall",
+    "version": "1.0.0",
+    "minAppVersion": "1.0.0",
+    "description": "Displays the first heading or first line of content as the title in the file explorer and tabs",
+    "author": "Jake Kovoor",
+    "isDesktopOnly": true
+}
